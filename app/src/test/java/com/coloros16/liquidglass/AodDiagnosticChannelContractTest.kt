@@ -1,5 +1,7 @@
 package com.coloros16.liquidglass
 
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -13,6 +15,12 @@ import java.io.File
  * （`stage-frame-fast` 只剩端点帧、`stage-clock-anchors` 独占配额）。
  */
 class AodDiagnosticChannelContractTest {
+    @Before
+    fun requirePrivateVerifierScript() {
+        Assume.assumeTrue(File("../scripts/aod_142_verify.py").isFile)
+    }
+
+
 
     private fun stage(): String = File(
         "src/main/kotlin/com/coloros16/liquidglass/hook/aod/AodStageHook.kt",
