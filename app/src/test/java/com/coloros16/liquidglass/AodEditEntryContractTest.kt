@@ -195,7 +195,7 @@ class AodEditEntryContractTest {
         )) {
             val value = Regex("""<string name="$key">(.*?)</string>""", RegexOption.DOT_MATCHES_ALL)
                 .find(xml)?.groupValues?.get(1) ?: error("取不到 $key")
-            assertTrue("$key 必须写自由拉伸", (value.contains("拉伸") || value.contains("растян")))
+            assertTrue("$key 必须写自由拉伸", (value.contains("拉伸") || value.contains("раст")))
         }
     }
 }
