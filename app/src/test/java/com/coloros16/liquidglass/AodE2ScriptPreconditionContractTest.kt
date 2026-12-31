@@ -1,5 +1,7 @@
 package com.coloros16.liquidglass
 
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -13,6 +15,13 @@ import java.io.File
  * 选过之后基线判据（不得出现 photo）不再成立。
  */
 class AodE2ScriptPreconditionContractTest {
+    @Before
+    fun requirePrivateE2Scripts() {
+        val names = listOf("aod_stretch_e2.py", "aod_backdrop_source_e2.py", "aod_lockhome_stage_e2.py", "aod_accept_140_142.py", "aod_photo_frames_e2.py", "aod_midframe_audit.py", "aod_seam_e2.py")
+        Assume.assumeTrue(names.all { File("../scripts/$it").isFile })
+    }
+
+
 
     private fun script(name: String): String = File("../scripts/$name").readText()
 
