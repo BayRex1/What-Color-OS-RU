@@ -5,6 +5,7 @@ on:
       - main
       - fix/island-and-lockscreen
     paths:
+      - '.github/workflows/**'
       - 'app/**'
       - 'gradle/**'
       - '*.gradle'
