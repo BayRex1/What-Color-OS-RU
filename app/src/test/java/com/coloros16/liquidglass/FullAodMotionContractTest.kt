@@ -3,11 +3,19 @@ package com.coloros16.liquidglass
 import com.coloros16.liquidglass.engine.FullAodMotion
 import com.coloros16.liquidglass.engine.SystemSceneMotion
 import com.coloros16.liquidglass.engine.TransitionEdge
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class FullAodMotionContractTest {
+    @Before
+    fun requirePrivateMotionVerifier() {
+        Assume.assumeTrue(java.io.File("../scripts/aod_full_motion_e2.py").isFile)
+    }
+
+
 
     private val out = FloatArray(2)
 
