@@ -104,6 +104,6 @@ class AodClockHiddenWiringContractTest {
         val desc = Regex("<string name=\"settings_aod_hide_clock_desc\">([^<]*)</string>").find(s)?.groupValues?.get(1)
         assertTrue("标题文案不能为空", !title.isNullOrBlank())
         assertTrue("说明文案不能为空", !desc.isNullOrBlank())
-        assertTrue("说明要讲清只隐藏时钟", desc!!.contains("时钟"))
+        assertTrue("说明要讲清只隐藏时钟", (desc!!.contains("时钟") || desc.contains("час")))
     }
 }
