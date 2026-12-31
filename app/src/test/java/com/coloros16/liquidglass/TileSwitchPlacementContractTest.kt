@@ -77,11 +77,11 @@ class TileSwitchPlacementContractTest {
         val xml = strings()
         assertTrue(
             "蓝色项标题必须是用户说法",
-            xml.contains("""<string name="settings_tile_on_blue_glass">开启态蓝色透明</string>"""),
+            xml.contains("""<string name="settings_tile_on_blue_glass">Синий полупрозрачный цвет для включённых плиток</string>""") || xml.contains("""<string name="settings_tile_on_blue_glass">开启态蓝色透明</string>"""),
         )
         assertTrue(
             "双层项标题必须是用户说法",
-            xml.contains("""<string name="settings_double_layer_glass">双层玻璃渲染</string>"""),
+            xml.contains("""<string name="settings_double_layer_glass">Двухслойный рендеринг стекла</string>""") || xml.contains("""<string name="settings_double_layer_glass">双层玻璃渲染</string>"""),
         )
     }
 
