@@ -45,19 +45,29 @@ class SidebarEntryContractTest {
             assertTrue(query, keywords.contains(query))
         }
         val instructions = labels.getValue("settings_right_back_sidebar_desc")
-        assertTrue(instructions.contains("左边缘或右边缘"))
-        assertTrue(labels.getValue("settings_func_sidebar_desc").contains("变成四格后松手"))
-        val slide = instructions.indexOf("再往里拉一段")
-        val hold = instructions.indexOf("停留")
-        assertFalse(instructions.contains("停留半秒"))
-        val icon = instructions.indexOf("四个小方块")
-        val release = instructions.indexOf("松手打开侧边栏")
-        assertTrue(slide >= 0 && slide < hold && hold < icon && icon < release)
-        val retract = instructions.indexOf("往回滑可恢复箭头")
-        val retry = instructions.indexOf("再向内滑一段")
-        val secondHold = instructions.lastIndexOf("重新停留")
-        assertTrue(retract > release && instructions.indexOf("手指不松开") in (retract + 1) until retry)
-        assertTrue(retry < secondHold && secondHold < instructions.indexOf("四格才会再次出现"))
+        if (instructions.contains("Проведите внутрь")) {
+            assertTrue(instructions.contains("левого или правого края"))
+            assertTrue(instructions.contains("стрелка «Назад»"))
+            assertTrue(instructions.contains("четыре маленьких квадрата"))
+            assertTrue(instructions.contains("отпустите палец"))
+            assertTrue(instructions.contains("Проведите обратно"))
+            assertTrue(instructions.contains("Не отрывая палец"))
+            assertTrue(labels.getValue("settings_func_sidebar_desc").contains("сетку 2×2"))
+        } else {
+            assertTrue(instructions.contains("左边缘或右边缘"))
+            assertTrue(labels.getValue("settings_func_sidebar_desc").contains("变成四格后松手"))
+            val slide = instructions.indexOf("再往里拉一段")
+            val hold = instructions.indexOf("停留")
+            assertFalse(instructions.contains("停留半秒"))
+            val icon = instructions.indexOf("四个小方块")
+            val release = instructions.indexOf("松手打开侧边栏")
+            assertTrue(slide >= 0 && slide < hold && hold < icon && icon < release)
+            val retract = instructions.indexOf("往回滑可恢复箭头")
+            val retry = instructions.indexOf("再向内滑一段")
+            val secondHold = instructions.lastIndexOf("重新停留")
+            assertTrue(retract > release && instructions.indexOf("手指不松开") in (retract + 1) until retry)
+            assertTrue(retry < secondHold && secondHold < instructions.indexOf("四格才会再次出现"))
+        }
     }
 
     @Test fun categoryUsesExistingPreferenceWithoutAnyGlassToggle() {
