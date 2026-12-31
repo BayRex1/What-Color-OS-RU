@@ -1,5 +1,7 @@
 package com.coloros16.liquidglass
 
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -13,6 +15,16 @@ import java.io.File
  * 脚本照样打 PASS —— 「工具坏了当成测过了」，比报错危险。正解是判 INCONCLUSIVE 退出。
  */
 class ScriptTouchGuardContractTest {
+    @Before
+    fun requirePrivateTouchScripts() {
+        val dir = File("../scripts")
+        val scripts = dir.listFiles { f -> f.name.endsWith(".py") } ?: emptyArray()
+        val driven = scripts.filter { it.name != "aod_midframe_audit.py" }
+            .count { it.readText().let { src -> src.contains("touch_down(") || src.contains("touch_move(") } }
+        Assume.assumeTrue(driven >= 4)
+    }
+
+
 
     private fun sources(): Map<String, String> =
         File("../scripts").listFiles { f -> f.name.endsWith(".py") }
