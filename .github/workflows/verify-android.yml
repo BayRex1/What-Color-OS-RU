@@ -1,11 +1,17 @@
 name: Android UI regression
 on:
   push:
-    branches: [fix/island-and-lockscreen]
+    branches:
+      - main
+      - fix/island-and-lockscreen
     paths:
       - 'app/**'
       - 'gradle/**'
+      - '*.gradle'
       - '*.gradle.kts'
+      - 'gradle.properties'
+      - 'settings.gradle.kts'
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency:
