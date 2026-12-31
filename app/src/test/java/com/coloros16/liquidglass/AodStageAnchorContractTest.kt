@@ -2,6 +2,8 @@ package com.coloros16.liquidglass
 
 import com.coloros16.liquidglass.engine.AodStageAnchors
 import com.coloros16.liquidglass.engine.SceneState
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -9,6 +11,13 @@ import org.junit.Test
 import java.io.File
 
 class AodStageAnchorContractTest {
+    @Before
+    fun requireLocalRomDumps() {
+        Assume.assumeTrue(File("../reference/pdem30/decompiled/systemui/sources/com/android/systemui/R.java").isFile)
+        Assume.assumeTrue(File("../reference/dc_sysui_160014/sources/com/android/systemui/R.java").isFile)
+    }
+
+
 
     private val roms = listOf(
         "reference/pdem30/decompiled/systemui/sources",
