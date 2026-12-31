@@ -110,7 +110,7 @@ class WallpaperSceneEntryContractTest {
             assertTrue("缺文案 $k", strings.contains("name=\"$k\""))
         }
         val locked = Regex("""name="wp_3d_curve_locked_by_scene">([^<]*)<""").find(strings)!!.groupValues[1]
-        assertTrue("锁定说明必须给出改回方法", locked.contains("改回") || locked.contains("无"))
+        assertTrue("锁定说明必须给出改回方法", locked.contains("改回") || locked.contains("无") || locked.contains("снова выбрать") || locked.contains("значение «Нет»"))
         for (bad in listOf("spec/", "KEY_", "snowmountain", "Prefs")) {
             assertTrue("用户文案不许出现内部词 $bad", !locked.contains(bad))
         }
