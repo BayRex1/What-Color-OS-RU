@@ -1,5 +1,7 @@
 package com.coloros16.liquidglass
 
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -14,6 +16,13 @@ import java.io.File
  * 预览页是自播、整条边 3840ms 走满 ⇒ 同一份 `SystemSceneMotion.sample` 能在这里量。
  */
 class PreviewFrameChannelContractTest {
+    @Before
+    fun requirePrivatePreviewScripts() {
+        Assume.assumeTrue(File("../scripts/aod_preview_lockalpha.py").isFile)
+        Assume.assumeTrue(File("../scripts/aod_preview_six_edges_e2.py").isFile)
+    }
+
+
 
     private val preview =
         File("src/main/kotlin/com/coloros16/liquidglass/ui/aod/AodPreviewView.kt").readText()
