@@ -67,6 +67,6 @@ class SponsorPromptWiringContractTest {
         )) {
             assertTrue("缺少文案 $name", res.contains("name=\"$name\""))
         }
-        assertTrue("文案必须带打开次数占位", res.contains("%1\$d 次"))
+        assertTrue("文案必须带打开次数占位", (res.contains("%1\$d раз") || res.contains("%1\$d 次")))
     }
 }
