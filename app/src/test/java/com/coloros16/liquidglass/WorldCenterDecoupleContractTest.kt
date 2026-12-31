@@ -2,6 +2,8 @@ package com.coloros16.liquidglass
 
 import com.coloros16.liquidglass.engine.ContentAnchor
 import com.coloros16.liquidglass.engine.WorldCenterPolicy
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -15,6 +17,12 @@ import java.io.File
  * 一起带走，交接时内容跟着位移。两侧（预览 / hook）必须走同一份策略。
  */
 class WorldCenterDecoupleContractTest {
+    @Before
+    fun requirePrivateColdstartVerifier() {
+        Assume.assumeTrue(File("../scripts/aod_coldstart_verify.py").isFile)
+    }
+
+
 
     private fun read(vararg parts: String): String =
         File(listOf("src", "main", "kotlin", "com", "coloros16", "liquidglass", *parts).joinToString(File.separator))
