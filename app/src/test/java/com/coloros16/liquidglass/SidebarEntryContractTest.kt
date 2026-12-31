@@ -41,7 +41,7 @@ class SidebarEntryContractTest {
             text.attributes.getNamedItem("name").nodeValue to text.textContent
         }
         val keywords = labels.getValue("settings_func_sidebar") + labels.getValue("settings_func_sidebar_desc") + entry
-        for (query in listOf("侧边栏", "左边缘", "右边缘", "返回手势", "返回箭头", "停留半秒", "停留时间", "最近任务")) {
+        for (query in listOf("侧边栏", "左边缘", "右边缘", "返回手势", "返回箭头", "停留半秒", "停留时间", "最近任务", "Боковая панель", "левого края", "правого края", "стрелку «Назад»", "Время удержания")) {
             assertTrue(query, keywords.contains(query))
         }
         val instructions = labels.getValue("settings_right_back_sidebar_desc")
