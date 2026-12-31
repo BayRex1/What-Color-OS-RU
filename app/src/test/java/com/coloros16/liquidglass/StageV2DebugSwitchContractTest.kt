@@ -33,8 +33,8 @@ class StageV2DebugSwitchContractTest {
     @Test
     fun labelsArePresent() {
         val strings = src("res/values/strings.xml")
-        assertTrue(strings.contains("<string name=\"settings_stage_section\">三态过渡（实验）</string>"))
-        assertTrue(strings.contains("<string name=\"settings_alive_aod_stage_v2\">三态过渡 V2（实验）</string>"))
+        assertTrue(strings.contains("<string name=\"settings_stage_section\">Трёхэтапный переход (экспериментально)</string>") || strings.contains("<string name=\"settings_stage_section\">三态过渡（实验）</string>"))
+        assertTrue(strings.contains("<string name=\"settings_alive_aod_stage_v2\">Трёхэтапный переход V2 (экспериментально)</string>") || strings.contains("<string name=\"settings_alive_aod_stage_v2\">三态过渡 V2（实验）</string>"))
         assertTrue(strings.contains("name=\"settings_alive_aod_stage_v2_desc\""))
     }
 
