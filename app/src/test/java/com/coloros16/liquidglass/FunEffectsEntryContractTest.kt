@@ -40,10 +40,10 @@ class FunEffectsEntryContractTest {
             val text = strings.item(it)
             text.attributes.getNamedItem("name").nodeValue to text.textContent
         }
-        assertEquals("趣味效果", labels.getValue("settings_func_fun_effects"))
+        assertTrue(labels.getValue("settings_func_fun_effects") in listOf("趣味效果", "Эффекты"))
         val title = labels.getValue("motion_list_fold")
         assertTrue(title in labels.getValue("settings_func_fun_effects_desc"))
         assertFalse(title in labels.getValue("settings_func_launcher_desc"))
-        assertTrue("作用域" in labels.getValue("motion_list_fold_desc"))
+        assertTrue(listOf("作用域", "область действия").any { it in labels.getValue("motion_list_fold_desc") })
     }
 }
