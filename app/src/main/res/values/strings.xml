@@ -588,117 +588,117 @@
     <string name="settings_keyguard_glass_desc">Заменяет часы, дату, виджеты и круглые кнопки внизу экрана блокировки на жидкое стекло. При отключении восстанавливается исходный системный вид.</string>
     <string name="settings_keyguard_glass_clock">Часы на экране блокировки</string>
     <string name="settings_keyguard_glass_date">Дата на экране блокировки</string>
-    <string name="settings_keyguard_glass_cards">锁屏小组件</string>
-    <string name="settings_keyguard_glass_shortcuts">锁屏底部圆钮</string>
+    <string name="settings_keyguard_glass_cards">Виджеты экрана блокировки</string>
+    <string name="settings_keyguard_glass_shortcuts">Круглые кнопки внизу экрана блокировки</string>
 
     <!-- 组件位置描述（类清单/管理对话框里「在哪里的」一句话） -->
-    <string name="loc_blur_drawable">通知中心与控制中心的多类卡片共用背景</string>
-    <string name="loc_base_drawable">桌面玻璃绘制基类</string>
-    <string name="loc_metaball">通知到达时的灯泡圆球（流体云黏连）</string>
-    <string name="loc_continuous">连续模糊层（通知/卡片背景）</string>
-    <string name="loc_mask_drawable">通知左滑/右滑的侧滑操作菜单</string>
-    <string name="loc_auto_blur">控制中心磁贴与 QS 亮度条背景</string>
-    <string name="loc_mix_color_tile">控制中心快捷开关磁贴</string>
-    <string name="loc_light_stroke">控制中心带描边的磁贴</string>
-    <string name="loc_notif_card">通知中心的通知卡片</string>
-    <string name="loc_custom_row">锁屏流体云的自定义通知卡行</string>
-    <string name="loc_capsule_bg">锁屏流体云胶囊的背景</string>
-    <string name="loc_capsule_ear">锁屏流体云胶囊两侧的圆耳朵</string>
-    <string name="loc_media_carousel">控制中心的媒体控制横幅</string>
-    <string name="loc_folder_bg">桌面文件夹的背景（闭合图标与打开卡片）</string>
-    <string name="loc_folder_icon">桌面文件夹图标</string>
-    <string name="loc_hotseat">桌面底部 Dock 常驻图标条</string>
-    <string name="loc_page_indicator">桌面底部的问小布搜索栏入口</string>
-    <string name="loc_launcher_card">桌面上的卡片、分组卡片与小组件背景</string>
-    <string name="loc_volume_seekbar">调节音量时弹出的竖向音量条</string>
-    <string name="loc_qs_brightness">控制中心的竖向亮度与音量滑杆</string>
-    <string name="loc_toggle_seekbar">亮度弹窗里的横向滑条</string>
-    <string name="loc_device_card_square">控制中心设备中心里的方形设备卡片</string>
-    <string name="loc_device_card_rect">控制中心设备中心里的长条设备卡片</string>
-    <string name="loc_device_entrance">控制中心设备空间里的小入口方块</string>
-    <string name="loc_device_entrance_rect">控制中心设备空间里的横长条入口卡（带标题）</string>
-    <string name="loc_device_entrance_nodevice">控制中心设备空间没设备时的整行入口占位卡</string>
-    <string name="loc_qs_detail">控制中心点开磁贴后弹出的展开大面板</string>
-    <string name="loc_qs_media_detail">控制中心媒体卡展开后的整块大底板</string>
-    <string name="loc_gallery_photo_bg">相册照片页的背景材质模糊</string>
-    <string name="loc_gallery_bg_view">相册内的通用背景模糊覆盖层</string>
-    <string name="loc_window_blur">对话框与侧边栏等窗口的背景模糊层</string>
-    <string name="loc_smart_sidebar">智能侧边栏的主面板</string>
-    <string name="loc_vertical_seekbar">竖向滑条（音量条等）</string>
-    <string name="loc_horizontal_seekbar">横向滑条</string>
-    <string name="loc_clear_all_button">最近任务页底部的清除全部按钮</string>
-    <string name="loc_popup_menu_backdrop">桌面长按弹出菜单后面的整屏毛玻璃背景</string>
+    <string name="loc_blur_drawable">Общий фон для разных карточек панели уведомлений и центра управления</string>
+    <string name="loc_base_drawable">Базовый класс отрисовки стекла рабочего стола</string>
+    <string name="loc_metaball">Светящийся шар при поступлении уведомления (слияние Fluid Cloud)</string>
+    <string name="loc_continuous">Непрерывный слой размытия (фон уведомлений и карточек)</string>
+    <string name="loc_mask_drawable">Боковое меню действий при смахивании уведомления влево или вправо</string>
+    <string name="loc_auto_blur">Фон плиток центра управления и ползунка яркости QS</string>
+    <string name="loc_mix_color_tile">Плитка быстрого переключателя центра управления</string>
+    <string name="loc_light_stroke">Плитка центра управления с обводкой</string>
+    <string name="loc_notif_card">Карточка уведомления в панели уведомлений</string>
+    <string name="loc_custom_row">Пользовательская строка уведомления Fluid Cloud на экране блокировки</string>
+    <string name="loc_capsule_bg">Фон капсулы Fluid Cloud на экране блокировки</string>
+    <string name="loc_capsule_ear">Круглые выступы по краям капсулы Fluid Cloud на экране блокировки</string>
+    <string name="loc_media_carousel">Баннер управления мультимедиа в центре управления</string>
+    <string name="loc_folder_bg">Фон папки рабочего стола (закрытый значок и раскрытая карточка)</string>
+    <string name="loc_folder_icon">Значок папки рабочего стола</string>
+    <string name="loc_hotseat">Постоянная панель значков Dock внизу рабочего стола</string>
+    <string name="loc_page_indicator">Строка поиска Xiaobu внизу рабочего стола</string>
+    <string name="loc_launcher_card">Фон карточек, групповых карточек и виджетов рабочего стола</string>
+    <string name="loc_volume_seekbar">Вертикальный ползунок, появляющийся при регулировке громкости</string>
+    <string name="loc_qs_brightness">Вертикальные ползунки яркости и громкости в центре управления</string>
+    <string name="loc_toggle_seekbar">Горизонтальный ползунок во всплывающем окне яркости</string>
+    <string name="loc_device_card_square">Квадратная карточка устройства в центре устройств центра управления</string>
+    <string name="loc_device_card_rect">Прямоугольная карточка устройства в центре устройств центра управления</string>
+    <string name="loc_device_entrance">Маленький квадратный ярлык в пространстве устройств центра управления</string>
+    <string name="loc_device_entrance_rect">Широкая карточка-ярлык с заголовком в пространстве устройств центра управления</string>
+    <string name="loc_device_entrance_nodevice">Заполнитель ярлыка на всю строку, когда в пространстве устройств центра управления нет устройств</string>
+    <string name="loc_qs_detail">Большая раскрытая панель, появляющаяся при нажатии на плитку центра управления</string>
+    <string name="loc_qs_media_detail">Большая подложка раскрытой медиакарточки центра управления</string>
+    <string name="loc_gallery_photo_bg">Размытие материала фона страницы фотографии в галерее</string>
+    <string name="loc_gallery_bg_view">Общий полупрозрачный слой размытия фона в галерее</string>
+    <string name="loc_window_blur">Слой размытия фона окон, например диалогов и боковой панели</string>
+    <string name="loc_smart_sidebar">Главная панель умной боковой панели</string>
+    <string name="loc_vertical_seekbar">Вертикальный ползунок (например, громкости)</string>
+    <string name="loc_horizontal_seekbar">Горизонтальный ползунок</string>
+    <string name="loc_clear_all_button">Кнопка «Очистить всё» внизу экрана недавних задач</string>
+    <string name="loc_popup_menu_backdrop">Полноэкранный матовый фон меню, открываемого долгим нажатием на рабочем столе</string>
 
     <!-- iOS 动态倾斜 / 透视（doc/spec/65，2026-09-16，实验性） -->
-    <string name="cat_tilt">倾斜与透视</string>
-    <string name="cat_tilt_desc">应用打开/退出时的 3D 倾斜（实验性）</string>
-    <string name="settings_anim_tilt_enabled">开启桌面倾斜动画</string>
-    <string name="settings_anim_tilt_enabled_desc">实验性功能：应用打开、退出或打断动画时，窗口和图标会有 iOS 风格 3D 倾斜。默认关闭。</string>
-    <string name="settings_anim_tilt_strength">倾斜强度</string>
-    <string name="settings_anim_tilt_strength_desc" formatted="false">调节前后倾斜角度；0% 为不倾斜，200% 为两倍角度。</string>
+    <string name="cat_tilt">Наклон и перспектива</string>
+    <string name="cat_tilt_desc">3D-наклон при открытии и закрытии приложений (экспериментально)</string>
+    <string name="settings_anim_tilt_enabled">Включить анимацию наклона рабочего стола</string>
+    <string name="settings_anim_tilt_enabled_desc">Экспериментальная функция: при открытии, закрытии или прерывании анимации окна и значки наклоняются в 3D в стиле iOS. По умолчанию выключено.</string>
+    <string name="settings_anim_tilt_strength">Интенсивность наклона</string>
+    <string name="settings_anim_tilt_strength_desc" formatted="false">Настройка угла наклона вперёд и назад; 0% — без наклона, 200% — двойной угол.</string>
     <string name="settings_anim_tilt_strength_value">%1$d%%</string>
-    <string name="settings_anim_tilt_perspective">透视强度</string>
-    <string name="settings_anim_tilt_perspective_desc" formatted="false">控制近大远小的透视效果。0 表示关闭；倾斜强度为 0 时无效。</string>
+    <string name="settings_anim_tilt_perspective">Интенсивность перспективы</string>
+    <string name="settings_anim_tilt_perspective_desc" formatted="false">Управляет перспективой, при которой близкие объекты выглядят крупнее дальних. 0 — выключено; не действует, если интенсивность наклона равна 0.</string>
     <string name="settings_anim_tilt_perspective_value">%1$d%%</string>
-    <string name="settings_anim_tilt_restart_note">实验性功能，修改后需重启桌面生效。</string>
+    <string name="settings_anim_tilt_restart_note">Экспериментальная функция. Для применения изменений требуется перезапустить рабочий стол.</string>
 
     <!-- [doc/spec/112+113] 通知卡动效（弹出/收回动画驱动，手指不参与；默认关，改动立即生效） -->
-    <string name="settings_notif_tilt_enabled">通知倾斜</string>
-    <string name="settings_notif_tilt_enabled_desc" formatted="false">通知横幅从摄像头位置飞入，并带倾斜效果；收回时向摄像头方向飞出。只影响玻璃，不影响文字。默认关闭。</string>
-    <string name="settings_notif_tilt_strength">通知卡倾斜角度</string>
-    <string name="settings_notif_tilt_strength_desc" formatted="false">调整倾斜角度，默认 3°；0° 表示关闭。角度越大透视越明显。</string>
+    <string name="settings_notif_tilt_enabled">Наклон уведомлений</string>
+    <string name="settings_notif_tilt_enabled_desc" formatted="false">Баннер уведомления вылетает из области камеры с наклоном, а при скрытии улетает обратно к камере. Влияет только на стекло, не на текст. По умолчанию выключено.</string>
+    <string name="settings_notif_tilt_strength">Угол наклона карточки уведомления</string>
+    <string name="settings_notif_tilt_strength_desc" formatted="false">Настройка угла наклона. По умолчанию 3°; 0° — выключено. Чем больше угол, тем заметнее перспектива.</string>
     <string name="settings_notif_tilt_strength_value">%1$d°</string>
-    <string name="settings_notif_fly_scale">飞入缩放幅度</string>
+    <string name="settings_notif_fly_scale">Масштаб при появлении</string>
     <string name="settings_notif_fly_scale_value">%1$d%%</string>
-    <string name="settings_notif_fly_scale_desc">横幅弹出和收回时的缩放幅度。0 表示只倾斜不缩放。</string>
+    <string name="settings_notif_fly_scale_desc">Изменение масштаба при появлении и скрытии баннера. 0 — только наклон, без изменения масштаба.</string>
 
     <!-- 玻璃效果配置（顶栏 + 配置管理） -->
-    <string name="glass_preset_config">配置</string>
-    <string name="glass_preset_default">默认</string>
-    <string name="glass_preset_add">+新增</string>
-    <string name="glass_preset_manage_title">玻璃配置管理</string>
-    <string name="glass_preset_add_row">+新增配置</string>
-    <string name="glass_preset_none_applied">未应用</string>
-    <string name="glass_preset_empty">还没有配置，点下方「+新增配置」创建一个。</string>
-    <string name="glass_preset_class_empty">还没有探测到可玻璃化的组件，打开或下拉一次系统界面后重开本页。</string>
-    <string name="glass_preset_empty_params_hint">已绑定类但未调整任何参数——该配置将按默认值生效。</string>
-    <string name="glass_preset_rename">重命名</string>
-    <string name="glass_preset_rename_title">重命名配置</string>
-    <string name="glass_preset_renamed">已重命名</string>
-    <string name="glass_preset_name_empty">名称不能为空</string>
-    <string name="glass_preset_builtin_locked">出厂风格档不可改名或删除，参数可自由调整。</string>
-    <string name="glass_preset_class_hint">已被其他配置占用的类会置灰，需先在原配置取消勾选。</string>
-    <string name="glass_preset_delete">删除配置</string>
-    <string name="glass_preset_close">关闭</string>
-    <string name="glass_preset_created">已新建「%1$s」</string>
-    <string name="glass_preset_deleted">已删除「%1$s」，它的类已回到默认效果</string>
-    <string name="glass_preset_name_fmt">配置%1$d</string>
+    <string name="glass_preset_config">Конфигурация</string>
+    <string name="glass_preset_default">По умолчанию</string>
+    <string name="glass_preset_add">+ Добавить</string>
+    <string name="glass_preset_manage_title">Управление конфигурациями стекла</string>
+    <string name="glass_preset_add_row">+ Добавить конфигурацию</string>
+    <string name="glass_preset_none_applied">Не применено</string>
+    <string name="glass_preset_empty">Конфигураций пока нет. Нажмите «+ Добавить конфигурацию» ниже, чтобы создать первую.</string>
+    <string name="glass_preset_class_empty">Компоненты, к которым можно применить стекло, ещё не обнаружены. Откройте или раскройте системный интерфейс и снова откройте эту страницу.</string>
+    <string name="glass_preset_empty_params_hint">Классы привязаны, но параметры не изменены — конфигурация будет работать со значениями по умолчанию.</string>
+    <string name="glass_preset_rename">Переименовать</string>
+    <string name="glass_preset_rename_title">Переименование конфигурации</string>
+    <string name="glass_preset_renamed">Переименовано</string>
+    <string name="glass_preset_name_empty">Имя не может быть пустым</string>
+    <string name="glass_preset_builtin_locked">Встроенный стиль нельзя переименовать или удалить, но его параметры можно свободно менять.</string>
+    <string name="glass_preset_class_hint">Классы, уже занятые другой конфигурацией, выделены серым. Сначала снимите их выбор в исходной конфигурации.</string>
+    <string name="glass_preset_delete">Удалить конфигурацию</string>
+    <string name="glass_preset_close">Закрыть</string>
+    <string name="glass_preset_created">Создана конфигурация «%1$s»</string>
+    <string name="glass_preset_deleted">Конфигурация «%1$s» удалена, её классы возвращены к эффектам по умолчанию</string>
+    <string name="glass_preset_name_fmt">Конфигурация %1$d</string>
 
     <!-- 圆角独立（按组件类单独设置圆角） -->
-    <string name="cat_corner">圆角独立</string>
-    <string name="cat_corner_desc">按组件类单独设置圆角</string>
-    <string name="corner_page_hint">这里统一管理所有圆角：为每一类组件单独指定圆角值，并控制圆角行为。未指定圆角值的沿用系统实测圆角；调整约 1 秒内生效。</string>
-    <string name="corner_follow_measured">跟随实测</string>
+    <string name="cat_corner">Индивидуальные скругления</string>
+    <string name="cat_corner_desc">Отдельная настройка скругления для каждого класса компонентов</string>
+    <string name="corner_page_hint">Здесь можно управлять всеми скруглениями: задавать отдельное значение для каждого типа компонентов и настраивать поведение скругления. Если значение не задано, используется измеренное системой. Изменения применяются примерно за 1 секунду.</string>
+    <string name="corner_follow_measured">Следовать измеренному значению</string>
     <string name="corner_custom_value">%1$d dp</string>
-    <string name="corner_reset">恢复跟随实测</string>
-    <string name="corner_adaptive_switch">圆角自适应</string>
-    <string name="corner_adaptive_desc">开启后，圆角值如果超过组件短边的一半，会自动回到短边一半，避免圆角过大变成圆团。</string>
-    <string name="corner_sync_external_switch">玻璃圆角跟随外部形状</string>
-    <string name="corner_sync_external_desc">开启后，玻璃内部圆角始终等于组件外部实际圆角；调整圆角值只改变外部形状，玻璃自动跟随。关闭后玻璃可以和外部用不同圆角。</string>
+    <string name="corner_reset">Вернуть измеренное значение</string>
+    <string name="corner_adaptive_switch">Адаптивное скругление</string>
+    <string name="corner_adaptive_desc">Если значение скругления превышает половину короткой стороны компонента, оно автоматически ограничивается половиной этой стороны, чтобы элемент не превратился в круг.</string>
+    <string name="corner_sync_external_switch">Скругление стекла следует внешней форме</string>
+    <string name="corner_sync_external_desc">При включении внутреннее скругление стекла всегда совпадает с фактическим внешним скруглением компонента. Изменение значения влияет только на внешнюю форму, стекло подстраивается автоматически. При отключении для стекла можно задать другое скругление.</string>
 
     <!-- [2026-09-17] 启动时升级提示（查 GitHub Releases 最新版本） -->
-    <string name="update_dialog_title">发现新版本</string>
-    <string name="update_dialog_message">当前版本 %1$s，最新版本 %2$s。\n\n是否前往下载？</string>
-    <string name="update_dialog_download">去下载</string>
-    <string name="update_dialog_ignore">忽略此版本</string>
-    <string name="update_dialog_later">以后再说</string>
-    <string name="update_dialog_open_failed">无法打开链接，请手动访问 GitHub Releases 页下载</string>
-    <string name="update_dialog_notes">更新简介：\n%1$s</string>
+    <string name="update_dialog_title">Доступна новая версия</string>
+    <string name="update_dialog_message">Текущая версия: %1$s. Последняя версия: %2$s.\n\nПерейти к загрузке?</string>
+    <string name="update_dialog_download">Скачать</string>
+    <string name="update_dialog_ignore">Игнорировать эту версию</string>
+    <string name="update_dialog_later">Позже</string>
+    <string name="update_dialog_open_failed">Не удалось открыть ссылку. Перейдите на страницу GitHub Releases и скачайте файл вручную.</string>
+    <string name="update_dialog_notes">Что нового:\n%1$s</string>
 
-    <string name="settings_notification_dissolve">删除通知时粒子飘散</string>
-    <string name="settings_notification_dissolve_desc">默认关闭。滑动删除与清空通知时，将卡片化为细颗粒飘散；不影响解锁或面板收起。需要 Android 13+ 硬件加速，省电模式和关闭系统动画时自动跳过。</string>
-    <string name="settings_notification_dissolve_speed">飘散速度</string>
-    <string name="settings_notification_dissolve_speed_value">%1$.2f×（越高越快）</string>
+    <string name="settings_notification_dissolve">Рассыпание частиц при удалении уведомления</string>
+    <string name="settings_notification_dissolve_desc">По умолчанию выключено. При смахивании уведомления или очистке всех уведомлений карточка рассыпается на мелкие частицы. Не влияет на разблокировку или сворачивание панели. Требуется аппаратное ускорение Android 13+; автоматически пропускается в режиме энергосбережения и при отключённых системных анимациях.</string>
+    <string name="settings_notification_dissolve_speed">Скорость рассыпания</string>
+    <string name="settings_notification_dissolve_speed_value">%1$.2f× (чем выше, тем быстрее)</string>
 
     <!-- 面板 / 桌面 / 流体云 / 息屏 页 -->
     <string name="settings_panel_group_notification">通知</string>
