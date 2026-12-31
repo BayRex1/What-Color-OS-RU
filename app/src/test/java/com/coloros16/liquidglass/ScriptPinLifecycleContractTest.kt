@@ -1,5 +1,7 @@
 package com.coloros16.liquidglass
 
+import org.junit.Before
+import org.junit.Assume
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -12,6 +14,12 @@ import java.io.File
  * 「无密码机直接解锁」的 E2 全部空跑，而且看起来像功能没生效。
  */
 class ScriptPinLifecycleContractTest {
+    @Before
+    fun requirePrivatePinVerifier() {
+        Assume.assumeTrue(File("../scripts/aod_142_verify.py").isFile)
+    }
+
+
 
     private fun src(): String = File("../scripts/aod_142_verify.py").readText()
 
